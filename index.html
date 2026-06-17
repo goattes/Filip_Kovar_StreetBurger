@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Street Burger Bar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --brand: #e61841; --brand-hover: #9e0000; }
+    html { scroll-padding-top: 70px; }
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, .navbar-brand, .display-1, .display-4, .display-6 { font-family: 'Bebas Neue', sans-serif; }
+    .text-brand { color: var(--brand) !important; }
+    .bg-brand { background-color: var(--brand) !important; color: #fff !important; }
+    .border-brand { border-color: var(--brand) !important; }
+    .btn-brand { background-color: var(--brand); color: #fff; border: 1px solid var(--brand); }
+    .btn-brand:hover { background-color: var(--brand-hover); border-color: var(--brand-hover); color: #fff; }
+    .btn-outline-brand { color: var(--brand); border: 1px solid var(--brand); background: transparent; }
+    .btn-outline-brand:hover { background-color: var(--brand); color: #fff; }
+  </style>
+</head>
+<body class="bg-dark text-light">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top border-bottom border-brand border-2">
+    <div class="container">
+      <a class="navbar-brand fs-3 text-brand" href="#hero"><i class="bi bi-fire me-1"></i>Street Burger Bar</a>
+      <button class="navbar-toggler border-brand" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Otevřít menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link fw-semibold text-uppercase" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold text-uppercase" href="#speciality">Speciality</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold text-uppercase" href="#onas">O nás</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold text-uppercase" href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="hero" class="bg-black text-white py-5">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6 text-center text-lg-start">
+          <span class="badge bg-brand fs-6 fw-semibold mb-3 px-3 py-2">🔥 Otevřeno každý den 11:00 – 23:00</span>
+          <h1 class="display-1 text-brand lh-1 mb-3">STREET<br>BURGER<br>BAR</h1>
+          <p class="lead text-secondary mb-4">Ručně formované burgery z čerstvého hovězího masa, pečené brioche bulky a omáčky mícháme denně. Žádné kompromisy. Naše burgery mají chuť, která zůstane.</p>
+          <div class="d-flex gap-3 justify-content-center justify-content-lg-start flex-wrap">
+            <a href="#menu" class="btn btn-brand btn-lg fw-bold px-4">Prohlédnout menu</a>
+            <a href="#onas" class="btn btn-outline-brand btn-lg px-4">Náš příběh</a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="row g-3 text-center">
+            <div class="col-6">
+              <div class="bg-dark border border-brand rounded-3 p-4">
+                <div class="display-4 text-brand fw-bold">12+</div>
+                <div class="text-secondary small text-uppercase fw-semibold">druhů burgerů</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="bg-dark border border-secondary rounded-3 p-4">
+                <div class="display-4 text-brand fw-bold">100%</div>
+                <div class="text-secondary small text-uppercase fw-semibold">čerstvé suroviny</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="bg-dark border border-secondary rounded-3 p-4">
+                <div class="display-4 text-brand fw-bold">8</div>
+                <div class="text-secondary small text-uppercase fw-semibold">let na trhu</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="bg-dark border border-brand rounded-3 p-4">
+                <div class="display-4 text-brand fw-bold">4.9</div>
+                <div class="text-secondary small text-uppercase fw-semibold"><i class="bi bi-star-fill text-brand"></i> hodnocení</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="py-5 bg-dark">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="display-4 text-brand">NAŠE MENU</h2>
+        <p class="text-secondary lead">Klasické i exotické, pro každou náladu.</p>
+        <hr class="border-brand opacity-50 w-25 mx-auto" />
+      </div>
+
+      <h3 class="text-brand text-uppercase fs-5 mb-3"><i class="bi bi-grid-3x3-gap-fill me-2"></i>Burgery</h3>
+      <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+
+        <div class="col">
+          <div class="card bg-black border border-brand h-100 text-white">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Classic Smash" style="height:200px;object-fit:cover">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Classic Smash</h5>
+                <span class="badge bg-brand fs-6">169 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Dvojitý smash patty, americký cheddar, ledový salát, rajče, okurky, domácí BBQ omáčka, brioche bun.</p>
+              <div class="d-flex gap-1 flex-wrap mt-3">
+                <span class="badge bg-secondary">🧀 Cheddar</span>
+                <span class="badge bg-secondary">🥩 Hovězí</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-black border border-brand h-100 text-white">
+            <img src="https://images.unsplash.com/photo-1625683257212-116d74981941?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="Smoky Bacon" style="height:200px;object-fit:cover">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Smoky Bacon</h5>
+                <span class="badge bg-brand fs-6">189 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Uzená slanina, karamelizovaná cibule, jalapeños, gouda, dijónová hořčice, crispy onion na vrchu.</p>
+              <div class="d-flex gap-1 flex-wrap mt-3">
+                <span class="badge bg-secondary">🥓 Slanina</span>
+                <span class="badge bg-secondary">🧅 Karamelizovaná cibule</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-black border border-brand h-100 text-white">
+            <img src="https://images.unsplash.com/photo-1610970878459-a0e464d7592b?q=80&w=1224&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="Veggie Bomb" style="height:200px;object-fit:cover">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Veggie Bomb</h5>
+                <span class="badge bg-brand fs-6">159 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Rostlinný patty z čočky a řepy, avokádová pomazánka, naklíčené semínka, paprikový hummus, celozrnný bun.</p>
+              <div class="d-flex gap-1 flex-wrap mt-3">
+                <span class="badge bg-success">🌱 Vegan</span>
+                <span class="badge bg-secondary">🥑 Avokádo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-black border border-secondary h-100 text-white">
+            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Spicy Inferno" style="height:200px;object-fit:cover">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Spicy Inferno</h5>
+                <span class="badge bg-brand fs-6">179 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Ghost pepper omáčka, jalapeños, sriracha mayo, pepperjack sýr, pickled red onion. Pouze pro odvážné.</p>
+              <div class="d-flex gap-1 flex-wrap mt-3">
+                <span class="badge bg-brand">🌶️ Extra pálivé</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-black border border-secondary h-100 text-white">
+            <img src="https://scontent.fbrq1-1.fna.fbcdn.net/v/t39.30808-6/542752078_1696253814650452_5613214539486064963_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1371&ctp=s2048x1371&_nc_cat=104&ccb=1-7&_nc_sid=127cfc&_nc_ohc=o6YqH1NPD20Q7kNvwHOyK0L&_nc_oc=Adp67QF8qXpVONjUJ63gKlykU1r7wyzhGN-eaIfE5ELLeYav9fY5SiteRm-B0wAOO6c11UANLWPa7gErI56tRJiv&_nc_zt=23&_nc_ht=scontent.fbrq1-1.fna&_nc_gid=T9J28JE2_s-M-MVRG6CQVw&_nc_ss=78289&oh=00_Af-segymL68BZfj4F-s-8om2C76nXznM94zl4iylcENy3Q&oe=6A378369" class="card-img-top" alt="Truffle Royale" style="height:200px;object-fit:cover">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Truffle Royale</h5>
+                <span class="badge bg-brand fs-6">219 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Wagyu beef, lanýžová mayo, křupavé šalotky, gruyère, rucola, prémiový brioche bun.</p>
+              <div class="d-flex gap-1 flex-wrap mt-3">
+                <span class="badge bg-brand">⭐ Prémiové</span>
+                <span class="badge bg-secondary">🍄 Lanýž</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-black border border-secondary h-100 text-white">
+            <img src="https://images.unsplash.com/photo-1637710847214-f91d99669e18?q=80&w=721&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="Chicken Crispy" style="height:200px;object-fit:cover">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Chicken Crispy</h5>
+                <span class="badge bg-brand fs-6">169 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Křupavé kuřecí prso, medovo-hořčičná omáčka, coleslaw, červená cibule, sweet chili.</p>
+              <div class="d-flex gap-1 flex-wrap mt-3">
+                <span class="badge bg-secondary">🍗 Kuřecí</span>
+                <span class="badge bg-secondary">🥬 Coleslaw</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="text-brand text-uppercase fs-5 mb-3"><i class="bi bi-list-ul me-2"></i>Přílohy & Nápoje</h3>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+
+        <div class="col">
+          <div class="card bg-black border border-secondary h-100 text-white">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Smash Fries</h5>
+                <span class="badge bg-brand fs-6">59 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Trojitě smažené hranolky, posypané domácím kořením, podávané s dipping omáčkou dle výběru.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-black border border-secondary h-100 text-white">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Onion Rings</h5>
+                <span class="badge bg-brand fs-6">69 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Velké cibulové kroužky v pivním těstíčku, zlatavě křupavé, s ranch dipem.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-black border border-secondary h-100 text-white">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <h5 class="card-title text-brand mb-0">Craft Milkshake</h5>
+                <span class="badge bg-brand fs-6">89 Kč</span>
+              </div>
+              <p class="card-text text-secondary small">Hustý milkshake z prémiové zmrzliny. Na výběr: vanilka, čokoláda, jahoda nebo karamel.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="speciality" class="py-5 bg-black">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="display-4 text-brand">SPECIALITY TÝDNE</h2>
+        <p class="text-secondary lead">Limitované kousky, dostupné do vyprodání zásob.</p>
+        <hr class="border-brand opacity-50 w-25 mx-auto" />
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+          <div class="card bg-dark border border-brand text-white p-2">
+            <div class="card-body text-center">
+              <span class="badge bg-brand mb-3 px-3 py-2 fs-6">🔥 Limitovaná edice</span>
+              <h3 class="text-brand display-6">Black Angus Superstack</h3>
+              <p class="text-secondary">Triple patty z Black Angus hovězího, tři druhy sýra, karamelizovaná cibule, sušená rajčata, pesto aioli a domácí nakládané okurky v briosce na másle grilovaném.</p>
+              <div class="d-flex justify-content-center gap-3 align-items-center mt-4">
+                <span class="display-6 text-brand fw-bold">249 Kč</span>
+                <a href="#kontakt" class="btn btn-brand fw-bold btn-lg">Objednat</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="onas" class="py-5 bg-dark">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6 text-center text-lg-start">
+          <h2 class="display-4 text-brand">NÁŠ PŘÍBĚH</h2>
+          <hr class="border-brand opacity-75 w-25 mb-4" />
+          <p class="text-secondary lead">Street Burger Bar vznikl v roce 2016 z jednoduché vize: dát světu burgery tak dobré, že nebudete potřebovat nic jiného.</p>
+          <p class="text-secondary">Začínali jsme jako food truck na ostravském náměstí. Dnes máme tři pobočky, ale vše se stále dělá ručně bez zmražených bulek či průmyslových omáček. Každý burger je malé dílo.</p>
+          <div class="row g-3 mt-2 text-center">
+            <div class="col-4">
+              <div class="bg-black rounded-3 p-3 border border-secondary">
+                <div class="h4 text-brand mb-0">2016</div>
+                <div class="small text-secondary">Vznik</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="bg-black rounded-3 p-3 border border-secondary">
+                <div class="h4 text-brand mb-0">3</div>
+                <div class="small text-secondary">Pobočky</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="bg-black rounded-3 p-3 border border-secondary">
+                <div class="h4 text-brand mb-0">50k+</div>
+                <div class="small text-secondary">Spokojených</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent border-secondary text-white py-3"><i class="bi bi-check-circle-fill text-brand me-3 fs-5"></i><strong>Lokální dodavatelé</strong> - maso z farem do 50 km</li>
+            <li class="list-group-item bg-transparent border-secondary text-white py-3"><i class="bi bi-check-circle-fill text-brand me-3 fs-5"></i><strong>Denně čerstvé bulky</strong> - vlastní pekárna od 6:00</li>
+            <li class="list-group-item bg-transparent border-secondary text-white py-3"><i class="bi bi-check-circle-fill text-brand me-3 fs-5"></i><strong>Bezlepkové varianty</strong> na vyžádání</li>
+            <li class="list-group-item bg-transparent border-secondary text-white py-3"><i class="bi bi-check-circle-fill text-brand me-3 fs-5"></i><strong>Alergeny uvedeny</strong> u každé položky menu</li>
+            <li class="list-group-item bg-transparent border-secondary text-white py-3"><i class="bi bi-check-circle-fill text-brand me-3 fs-5"></i><strong>Rozvoz po Ostravě</strong> do 30 minut</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="py-5 bg-black">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="display-4 text-brand">KONTAKT & POBOČKY</h2>
+        <hr class="border-brand opacity-50 w-25 mx-auto" />
+      </div>
+      <div class="row row-cols-1 row-cols-md-3 g-4 text-center">
+
+        <div class="col">
+          <div class="card bg-dark border border-brand h-100 text-white p-3">
+            <div class="card-body">
+              <i class="bi bi-geo-alt-fill text-brand fs-1 mb-3 d-block"></i>
+              <h5 class="text-brand">Zlíneček</h5>
+              <p class="text-secondary small mb-1">Náměstí Míru 174, 760 01 Zlín</p>
+              <p class="text-secondary small mb-1"><i class="bi bi-clock me-1"></i>Po–Ne: 11:00 – 23:00</p>
+              <p class="text-secondary small"><i class="bi bi-telephone me-1"></i>+420 596 111 222</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-dark border border-secondary h-100 text-white p-3">
+            <div class="card-body">
+              <i class="bi bi-geo-alt-fill text-brand fs-1 mb-3 d-block"></i>
+              <h5 class="text-brand">Karlovy Vary</h5>
+              <p class="text-secondary small mb-1">Hlavní třída 44, 708 00 Karlovy Vary</p>
+              <p class="text-secondary small mb-1"><i class="bi bi-clock me-1"></i>Po–Ne: 11:00 – 22:00</p>
+              <p class="text-secondary small"><i class="bi bi-telephone me-1"></i>+420 596 333 444</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card bg-dark border border-secondary h-100 text-white p-3">
+            <div class="card-body">
+              <i class="bi bi-geo-alt-fill text-brand fs-1 mb-3 d-block"></i>
+              <h5 class="text-brand">Praha</h5>
+              <p class="text-secondary small mb-1">Národní 63, 110 00 Praha 1</p>
+              <p class="text-secondary small mb-1"><i class="bi bi-clock me-1"></i>Čt–So: 14:00 – 02:00</p>
+              <p class="text-secondary small"><i class="bi bi-telephone me-1"></i>+420 596 555 666</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="row mt-5 text-center">
+        <div class="col">
+          <p class="text-secondary mb-3">Sledujte nás</p>
+          <div class="d-flex justify-content-center gap-3">
+            <a href="#" class="btn btn-outline-brand btn-lg rounded-circle" style="width:52px;height:52px;line-height:1.6;"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="btn btn-outline-brand btn-lg rounded-circle" style="width:52px;height:52px;line-height:1.6;"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="btn btn-outline-brand btn-lg rounded-circle" style="width:52px;height:52px;line-height:1.6;"><i class="bi bi-tiktok"></i></a>
+            <a href="mailto:info@streetburger.cz" class="btn btn-outline-brand btn-lg rounded-circle" style="width:52px;height:52px;line-height:1.6;"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black border-top border-brand py-4">
+    <div class="container">
+      <div class="row align-items-center text-center text-md-start g-3">
+        <div class="col-12 col-md-4">
+          <span class="fs-4 text-brand fw-bold"><i class="bi bi-fire me-1"></i>Street Burger Bar</span>
+        </div>
+        <div class="col-12 col-md-4 text-center">
+          <p class="text-secondary small mb-0">© 2026 Street Burger Bar. Všechna práva vyhrazena.</p>
+        </div>
+        <div class="col-12 col-md-4 text-md-end">
+          <a href="https://portfolio-kovar.vercel.app" target="_blank" class="text-brand small text-decoration-none">
+            <i class="bi bi-person-circle me-1"></i>Portfolio autora
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
